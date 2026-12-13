@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BabakStudio.API/BabakStudio.API.csproj" />
+  <Project Path="BabakStudio.Application/BabakStudio.Application.csproj" />
+  <Project Path="BabakStudio.Core/BabakStudio.Core.csproj" />
+  <Project Path="BabakStudio.Infrastructure/BabakStudio.Infrastructure.csproj" />
+</Solution>

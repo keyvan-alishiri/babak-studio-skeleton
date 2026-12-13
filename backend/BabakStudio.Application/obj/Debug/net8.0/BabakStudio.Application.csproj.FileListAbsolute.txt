@@ -1,0 +1,17 @@
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Application\bin\Debug\net8.0\BabakStudio.Application.deps.json
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Application\bin\Debug\net8.0\BabakStudio.Application.dll
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Application\bin\Debug\net8.0\BabakStudio.Application.pdb
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Application\bin\Debug\net8.0\BabakStudio.Core.dll
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Application\bin\Debug\net8.0\BabakStudio.Infrastructure.dll
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Application\bin\Debug\net8.0\BabakStudio.Core.pdb
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Application\bin\Debug\net8.0\BabakStudio.Infrastructure.pdb
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Application\obj\Debug\net8.0\BabakStudio.Application.csproj.AssemblyReference.cache
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Application\obj\Debug\net8.0\BabakStudio.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Application\obj\Debug\net8.0\BabakStudio.Application.AssemblyInfoInputs.cache
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Application\obj\Debug\net8.0\BabakStudio.Application.AssemblyInfo.cs
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Application\obj\Debug\net8.0\BabakStudio.Application.csproj.CoreCompileInputs.cache
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Application\obj\Debug\net8.0\BabakStu.B35C27E4.Up2Date
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Application\obj\Debug\net8.0\BabakStudio.Application.dll
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Application\obj\Debug\net8.0\refint\BabakStudio.Application.dll
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Application\obj\Debug\net8.0\BabakStudio.Application.pdb
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Application\obj\Debug\net8.0\ref\BabakStudio.Application.dll

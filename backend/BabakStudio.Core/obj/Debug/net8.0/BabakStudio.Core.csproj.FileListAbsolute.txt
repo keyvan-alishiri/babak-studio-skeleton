@@ -1,0 +1,11 @@
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Core\bin\Debug\net8.0\BabakStudio.Core.deps.json
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Core\bin\Debug\net8.0\BabakStudio.Core.dll
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Core\bin\Debug\net8.0\BabakStudio.Core.pdb
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Core\obj\Debug\net8.0\BabakStudio.Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Core\obj\Debug\net8.0\BabakStudio.Core.AssemblyInfoInputs.cache
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Core\obj\Debug\net8.0\BabakStudio.Core.AssemblyInfo.cs
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Core\obj\Debug\net8.0\BabakStudio.Core.csproj.CoreCompileInputs.cache
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Core\obj\Debug\net8.0\BabakStudio.Core.dll
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Core\obj\Debug\net8.0\refint\BabakStudio.Core.dll
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Core\obj\Debug\net8.0\BabakStudio.Core.pdb
+E:\BabakStudio-WebApi\BabakStudio.Skeleton\BabakStudio.Skeleton\backend\BabakStudio.Core\obj\Debug\net8.0\ref\BabakStudio.Core.dll
